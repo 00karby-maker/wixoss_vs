@@ -47,7 +47,7 @@ class _StatsPageState extends State<StatsPage> {
 
 // 固定の色マップ
 final Map<String, Color> lrigColors = {
-    // 白ルリグ
+// 白ルリグ
   "タマ": Color(0xFFffffff),"タウィル": Color(0xFFf8fbf8),"サシェ": Color(0xFFf3f3f2),"リメンバ": Color(0xFFc1e4e9),"ドーナ": Color(0xFFffdead),
   "アキノ": Color(0xFFfef3c9),"LION": Color(0xFFfffae6),"ノヴァ": Color(0xFFfffaf0),"ゆかゆか": Color(0xFFffebcd),"ガブリエラ": Color(0xFFfaebd7),
   "るう子": Color(0xFFe6e6e6),"ゆきめ": Color(0xFFdaf3ef),"ハイティ":Color(0xFFFFF0),"エマ": Color(0xFFe5d2c5),"にじさんじ": Color(0xFFdcdddd),"リゼ": Color(0xFFcbb994),
